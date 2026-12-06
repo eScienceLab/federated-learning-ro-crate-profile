@@ -1,14 +1,17 @@
 # Federated Learning RO-Crate Profile
 
 Version: 0.1  
-Permalink: N/A – use draft link <https://esciencelab.org.uk/federated-learning-ro-crate-profile/federated-learning-profile.html>  
+Permalink: <https://w3id.org/ro/fl-crate/0.1> 
+ 
 Authors:
 
 * Eli Chadwick, <https://orcid.org/0000-0002-0035-6475>
 * Ana T. Freitas, <https://orcid.org/0000-0002-2997-5990>
 * Carles Hernandez, <https://orcid.org/0000-0001-5393-3195>
 
-Example metadata file: [JSON-LD](example-fl-crate/ro-crate-metadata.json), [HTML preview](example-fl-crate/ro-crate-preview.html)
+Example metadata file: [JSON-LD](example/ro-crate-metadata.json), [HTML preview](example/ro-crate-preview.html)
+
+Profile Crate: [JSON-LD](ro-crate-metadata.json), [HTML preview](ro-crate-preview.html)
 
 © 2025 The University of Manchester, UK
 
@@ -42,7 +45,7 @@ To summarise this profile as an extension of Process Run Crate: the [CreateActio
 
 ### Example Metadata Document (`ro-crate-metadata.json`)
 
-Example metadata file: [JSON-LD](example-fl-crate/ro-crate-metadata.json), [HTML preview](example-fl-crate/ro-crate-preview.html).
+Example metadata file: [JSON-LD](example/ro-crate-metadata.json), [HTML preview](example/ro-crate-preview.html).
 
 ## Input data
 
