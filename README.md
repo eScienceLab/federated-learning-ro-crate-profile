@@ -33,7 +33,7 @@ npm install ro-crate-html
 rochtml fl-crate/ro-crate-metadata.json
 ```
 
-The `example-fl-crate` folder contains the example RO-Crate hosted on the [website](https://esciencelab.org.uk/federated-learning-ro-crate-profile/). This can be manually updated as required by copying from `fl-crate` (the folders are separated to prevent accidentally updating the live example while working on changes to the `make_crate.py` script).
+The `0.1/example` folder contains the example RO-Crate hosted on the [website](https://esciencelab.org.uk/federated-learning-ro-crate-profile/). This can be manually updated as required by copying from `fl-crate` (the folders are separated to prevent accidentally updating the live example while working on changes to the `make_crate.py` script).
 
 ## Where to find useful metadata and identifiers
 

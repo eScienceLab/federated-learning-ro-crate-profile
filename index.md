@@ -14,9 +14,9 @@ Unless required by applicable law or agreed to in writing, software distributed 
 
 A RO-Crate profile for federated learning is being developed as part of the [Fed-A-Crate project](https://elixir-europe.org/how-we-work/scientific-programme/science/hdtr/genomic-data) within the [ELIXIR Human Data and Translational Research programme](https://elixir-europe.org/how-we-work/scientific-programme/science/hdtr).
 
-**Read the profile here: [Federated Learning Profile](federated-learning-profile.md).**
+**Read the profile here: [Federated Learning Profile](0.1/profile.md).**
 
-There is an example RO-Crate which follows the profile: [HTML preview](example-fl-crate/ro-crate-preview.html), [JSON-LD](example-fl-crate/ro-crate-metadata.json).
+There is an example RO-Crate which follows the profile: [HTML preview](0.1/example/ro-crate-preview.html), [JSON-LD](0.1/example/ro-crate-metadata.json).
 
 ## Example crate details
 
