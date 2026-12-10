@@ -214,3 +214,6 @@ __marimo__/
 _site
 .sass-cache
 .jekyll-metadata
+
+# macOS Finder files
+.DS_Store

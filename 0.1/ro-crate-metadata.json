@@ -1,0 +1,202 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.3/context",
+  "@graph": [
+    {
+      "@id": "https://spdx.org/licenses/Apache-2.0",
+      "@type": "CreativeWork",
+      "name": "Apache License 2.0"
+    },
+    {
+      "@id": "https://orcid.org/0000-0002-0035-6475",
+      "@type": "Person",
+      "name": "Eli Chadwick"
+    },
+    {
+      "@id": "https://orcid.org/0000-0002-2997-5990",
+      "@type": "Person",
+      "name": "Ana T. Freitas"
+    },
+    {
+      "@id": "https://orcid.org/0000-0001-5393-3195",
+      "@type": "Person",
+      "name": "Carles Hernandez"
+    },
+    {
+      "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md",
+      "@type": "File",
+      "name": "Federated Learning RO-Crate Profile description (Markdown)",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "https://schema.org/CreativeWork",
+      "@type": "DefinedTerm",
+      "name": "CreativeWork"
+    },
+    {
+      "@id": "http://www.w3.org/ns/dx/prof/Profile",
+      "@type": "DefinedTerm",
+      "name": "Profile"
+    },
+    {
+      "@id": "http://schema.org/CreateAction",
+      "@type": "DefinedTerm",
+      "name": "CreateAction"
+    },
+    {
+      "@id": "http://schema.org/SoftwareSourceCode",
+      "@type": "DefinedTerm",
+      "name": "SoftwareSourceCode"
+    },
+    {
+      "@id": "http://schema.org/SoftwareApplication",
+      "@type": "DefinedTerm",
+      "name": "SoftwareApplication"
+    },
+    {
+      "@id": "https://bioschemas.org/ComputationalWorkflow",
+      "@type": "DefinedTerm",
+      "name": "ComputationalWorkflow"
+    },
+    {
+      "@id": "http://schema.org/PropertyValue",
+      "@type": "DefinedTerm",
+      "name": "PropertyValue"
+    },
+    {
+      "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json",
+      "@type": "File",
+      "name": "Federated Learning RO-Crate (RO-Crate JSON-LD)",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html",
+      "@type": "File",
+      "name": "Federated Learning RO-Crate (RO-Crate HTML preview)",
+      "encodingFormat": "text/html"
+    },
+    {
+      "@id": "#hasSpecification",
+      "@type": "ResourceDescriptor",
+      "hasRole": {
+        "@id": "http://www.w3.org/ns/dx/prof/role/specification"
+      },
+      "hasArtifact": {
+        "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md"
+      }
+    },
+    {
+      "@id": "#hasExample",
+      "@type": "ResourceDescriptor",
+      "hasRole": {
+        "@id": "http://www.w3.org/ns/dx/prof/role/example"
+      },
+      "hasArtifact": [
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json"
+        },
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html"
+        }
+      ]
+    },
+    {
+      "@id": "https://ror.org/027m9bs27",
+      "@type": "Organization",
+      "name": "The University of Manchester",
+      "url": "https://ror.org/027m9bs27"
+    },
+    {
+      "@id": "https://w3id.org/ro/fl-crate/0.1",
+      "@type": [
+        "Dataset",
+        "Profile"
+      ],
+      "license": {
+        "@id": "https://spdx.org/licenses/Apache-2.0"
+      },
+      "name": "Federated Learning RO-Crate Profile",
+      "description": "This profile provides guidance on how to describe federated learning processes using RO-Crate.",
+      "author": [
+        {
+          "@id": "https://orcid.org/0000-0002-0035-6475"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-2997-5990"
+        },
+        {
+          "@id": "https://orcid.org/0000-0001-5393-3195"
+        }
+      ],
+      "keywords": [
+        "federated learning",
+        "machine learning"
+      ],
+      "version": "0.1",
+      "hasPart": [
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md"
+        },
+        {
+          "@id": "https://schema.org/CreativeWork"
+        },
+        {
+          "@id": "http://www.w3.org/ns/dx/prof/Profile"
+        },
+        {
+          "@id": "http://schema.org/CreateAction"
+        },
+        {
+          "@id": "http://schema.org/SoftwareSourceCode"
+        },
+        {
+          "@id": "http://schema.org/SoftwareApplication"
+        },
+        {
+          "@id": "https://bioschemas.org/ComputationalWorkflow"
+        },
+        {
+          "@id": "http://schema.org/PropertyValue"
+        },
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json"
+        },
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html"
+        }
+      ],
+      "hasResource": [
+        {
+          "@id": "#hasSpecification"
+        },
+        {
+          "@id": "#hasExample"
+        }
+      ],
+      "datePublished": "2026-12-10T15:12:46.2923660Z",
+      "funder": {
+        "@id": "https://ror.org/027m9bs27"
+      },
+      "isProfileOf": {
+        "@id": "https://w3id.org/ro/crate/1.3"
+      }
+    },
+    {
+      "@id": "https://spdx.org/licenses/CC0-1.0",
+      "@type": "CreativeWork",
+      "name": "Creative Commons Zero v1.0 Universal"
+    },
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "https://w3id.org/ro/fl-crate/0.1"
+      },
+      "license": {
+        "@id": "https://spdx.org/licenses/CC0-1.0"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.3"
+      }
+    }
+  ]
+}

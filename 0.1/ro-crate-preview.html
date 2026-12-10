@@ -1,0 +1,833 @@
+
+
+<html>
+<head>
+
+
+<script type="application/ld+json"> 
+  {
+  "@context": [
+    "https://w3id.org/ro/crate/1.3/context"
+  ],
+  "@graph": [
+    {
+      "@id": "https://spdx.org/licenses/Apache-2.0",
+      "@type": "CreativeWork",
+      "name": "Apache License 2.0"
+    },
+    {
+      "@id": "https://orcid.org/0000-0002-0035-6475",
+      "@type": "Person",
+      "name": "Eli Chadwick"
+    },
+    {
+      "@id": "https://orcid.org/0000-0002-2997-5990",
+      "@type": "Person",
+      "name": "Ana T. Freitas"
+    },
+    {
+      "@id": "https://orcid.org/0000-0001-5393-3195",
+      "@type": "Person",
+      "name": "Carles Hernandez"
+    },
+    {
+      "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md",
+      "@type": "File",
+      "name": "Federated Learning RO-Crate Profile description (Markdown)",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "https://schema.org/CreativeWork",
+      "@type": "DefinedTerm",
+      "name": "CreativeWork"
+    },
+    {
+      "@id": "http://www.w3.org/ns/dx/prof/Profile",
+      "@type": "DefinedTerm",
+      "name": "Profile"
+    },
+    {
+      "@id": "http://schema.org/CreateAction",
+      "@type": "DefinedTerm",
+      "name": "CreateAction"
+    },
+    {
+      "@id": "http://schema.org/SoftwareSourceCode",
+      "@type": "DefinedTerm",
+      "name": "SoftwareSourceCode"
+    },
+    {
+      "@id": "http://schema.org/SoftwareApplication",
+      "@type": "DefinedTerm",
+      "name": "SoftwareApplication"
+    },
+    {
+      "@id": "https://bioschemas.org/ComputationalWorkflow",
+      "@type": "DefinedTerm",
+      "name": "ComputationalWorkflow"
+    },
+    {
+      "@id": "http://schema.org/PropertyValue",
+      "@type": "DefinedTerm",
+      "name": "PropertyValue"
+    },
+    {
+      "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json",
+      "@type": "File",
+      "name": "Federated Learning RO-Crate (RO-Crate JSON-LD)",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html",
+      "@type": "File",
+      "name": "Federated Learning RO-Crate (RO-Crate HTML preview)",
+      "encodingFormat": "text/html"
+    },
+    {
+      "@id": "#hasSpecification",
+      "@type": "ResourceDescriptor",
+      "hasRole": {
+        "@id": "http://www.w3.org/ns/dx/prof/role/specification"
+      },
+      "hasArtifact": {
+        "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md"
+      }
+    },
+    {
+      "@id": "#hasExample",
+      "@type": "ResourceDescriptor",
+      "hasRole": {
+        "@id": "http://www.w3.org/ns/dx/prof/role/example"
+      },
+      "hasArtifact": [
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json"
+        },
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html"
+        }
+      ]
+    },
+    {
+      "@id": "https://ror.org/027m9bs27",
+      "@type": "Organization",
+      "name": "The University of Manchester",
+      "url": "https://ror.org/027m9bs27"
+    },
+    {
+      "@id": "https://w3id.org/ro/fl-crate/0.1",
+      "@type": [
+        "Dataset",
+        "Profile"
+      ],
+      "license": {
+        "@id": "https://spdx.org/licenses/Apache-2.0"
+      },
+      "name": "Federated Learning RO-Crate Profile",
+      "description": "This profile provides guidance on how to describe federated learning processes using RO-Crate.",
+      "author": [
+        {
+          "@id": "https://orcid.org/0000-0002-0035-6475"
+        },
+        {
+          "@id": "https://orcid.org/0000-0002-2997-5990"
+        },
+        {
+          "@id": "https://orcid.org/0000-0001-5393-3195"
+        }
+      ],
+      "keywords": [
+        "federated learning",
+        "machine learning"
+      ],
+      "version": "0.1",
+      "hasPart": [
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md"
+        },
+        {
+          "@id": "https://schema.org/CreativeWork"
+        },
+        {
+          "@id": "http://www.w3.org/ns/dx/prof/Profile"
+        },
+        {
+          "@id": "http://schema.org/CreateAction"
+        },
+        {
+          "@id": "http://schema.org/SoftwareSourceCode"
+        },
+        {
+          "@id": "http://schema.org/SoftwareApplication"
+        },
+        {
+          "@id": "https://bioschemas.org/ComputationalWorkflow"
+        },
+        {
+          "@id": "http://schema.org/PropertyValue"
+        },
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json"
+        },
+        {
+          "@id": "https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html"
+        }
+      ],
+      "hasResource": [
+        {
+          "@id": "#hasSpecification"
+        },
+        {
+          "@id": "#hasExample"
+        }
+      ],
+      "datePublished": "2026-12-10T15:12:46.2923660Z",
+      "funder": {
+        "@id": "https://ror.org/027m9bs27"
+      },
+      "isProfileOf": {
+        "@id": "https://w3id.org/ro/crate/1.3"
+      }
+    },
+    {
+      "@id": "https://spdx.org/licenses/CC0-1.0",
+      "@type": "CreativeWork",
+      "name": "Creative Commons Zero v1.0 Universal"
+    },
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "https://w3id.org/ro/fl-crate/0.1"
+      },
+      "license": {
+        "@id": "https://spdx.org/licenses/CC0-1.0"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.3"
+      }
+    }
+  ]
+}
+</script>
+
+    
+<!-- script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script -->
+<script src="https://unpkg.com/ro-crate-html@0.1/dist/ro-crate-dynamic.min.js"></script>
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<meta charset='utf-8'/>
+<style>
+
+table.table {
+  padding-bottom: 300px;
+}
+</style>
+</head>
+
+
+<body>
+
+  <nav class="navbar">
+
+    <ul class="nav navbar-nav" >
+        <li ><a href="#"><span class="glyphicon glyphicon-home dataset_name">&nbsp;Federated Learning RO-Crate Profile</span></a></li>
+    </ul>
+
+  </nav>
+<div class="container">
+<div class="jumbotron">
+<h4 class="citation"></h4>
+<h3 class="item_name">Federated Learning RO-Crate Profile</h3>
+
+
+<a href="./ro-crate-metadata.json">⬇️🏷️ Download all the metadata for <span class='name'>Federated Learning RO-Crate Profile</span> in JSON-LD format</a>
+
+
+<div id="check"></div>
+
+
+</div>
+
+
+
+<div id="summary">
+<div class='all-meta'>
+            <div>
+                <h3><a href="https://w3id.org/ro/fl-crate/0.1">Go to: </a> Federated Learning RO-Crate Profile</h3>
+                
+                
+                
+                
+        <div id="https://w3id.org/ro/fl-crate/0.1">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://w3id.org/ro/fl-crate/0.1">https://w3id.org/ro/fl-crate/0.1</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Federated Learning RO-Crate Profile</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><ul>
+                        <li><span>Dataset</span></li>
+                        
+                        <li><span>Profile</span></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">description<span>&nbsp;</span><a href="http://schema.org/description">[?]</a></th>
+            <td style='text-align:left'><span>This profile provides guidance on how to describe federated learning processes using RO-Crate.</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">funder<span>&nbsp;</span><a href="http://schema.org/funder">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//ror.org/027m9bs27">The University of Manchester</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">datePublished<span>&nbsp;</span><a href="http://schema.org/datePublished">[?]</a></th>
+            <td style='text-align:left'><span>2026-12-10T15:12:46.2923660Z</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">author<span>&nbsp;</span><a href="http://schema.org/author">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><a href="#https%3A//orcid.org/0000-0002-0035-6475">Eli Chadwick</a></li>
+                        
+                        <li><a href="#https%3A//orcid.org/0000-0002-2997-5990">Ana T. Freitas</a></li>
+                        
+                        <li><a href="#https%3A//orcid.org/0000-0001-5393-3195">Carles Hernandez</a></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">license<span>&nbsp;</span><a href="http://schema.org/license">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//spdx.org/licenses/Apache-2.0">Apache License 2.0</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">keywords<span>&nbsp;</span><a href="http://schema.org/keywords">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><span>federated learning</span></li>
+                        
+                        <li><span>machine learning</span></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">version<span>&nbsp;</span><a href="http://schema.org/version">[?]</a></th>
+            <td style='text-align:left'><span>0.1</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><a href="#https%3A//github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md">Federated Learning RO-Crate Profile description (Markdown)</a></li>
+                        
+                        <li><a href="#https%3A//schema.org/CreativeWork">CreativeWork</a></li>
+                        
+                        <li><a href="#http%3A//www.w3.org/ns/dx/prof/Profile">Profile</a></li>
+                        
+                        <li><a href="#http%3A//schema.org/CreateAction">CreateAction</a></li>
+                        
+                        <li><a href="#http%3A//schema.org/SoftwareSourceCode">SoftwareSourceCode</a></li>
+                        
+                        <li><a href="#http%3A//schema.org/SoftwareApplication">SoftwareApplication</a></li>
+                        
+                        <li><a href="#https%3A//bioschemas.org/ComputationalWorkflow">ComputationalWorkflow</a></li>
+                        
+                        <li><a href="#http%3A//schema.org/PropertyValue">PropertyValue</a></li>
+                        
+                        <li><a href="#https%3A//github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json">Federated Learning RO-Crate (RO-Crate JSON-LD)</a></li>
+                        
+                        <li><a href="#https%3A//github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html">Federated Learning RO-Crate (RO-Crate HTML preview)</a></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasResource<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasResource">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><a href="#%23hasSpecification">#hasSpecification</a></li>
+                        
+                        <li><a href="#%23hasExample">#hasExample</a></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">isProfileOf<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/isProfileOf">[?]</a></th>
+            <td style='text-align:left'><a href="https://w3id.org/ro/crate/1.3">https://w3id.org/ro/crate/1.3</a></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">about<span>&nbsp;</span><a href="http://schema.org/about">[?]</a></th>
+            <td style='text-align:left'><a href="#ro-crate-metadata.json">ro-crate-metadata.json</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://ror.org/027m9bs27">Go to: </a> The University of Manchester</h3>
+                
+                
+                
+                
+        <div id="https://ror.org/027m9bs27">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://ror.org/027m9bs27">https://ror.org/027m9bs27</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>The University of Manchester</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>Organization</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">url<span>&nbsp;</span><a href="http://schema.org/url">[?]</a></th>
+            <td style='text-align:left'><a href="https://ror.org/027m9bs27">https://ror.org/027m9bs27</a></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">funder<span>&nbsp;</span><a href="http://schema.org/funder">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://orcid.org/0000-0002-0035-6475">Go to: </a> Eli Chadwick</h3>
+                
+                
+                
+                
+        <div id="https://orcid.org/0000-0002-0035-6475">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://orcid.org/0000-0002-0035-6475">https://orcid.org/0000-0002-0035-6475</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Eli Chadwick</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>Person</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">author<span>&nbsp;</span><a href="http://schema.org/author">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://orcid.org/0000-0002-2997-5990">Go to: </a> Ana T. Freitas</h3>
+                
+                
+                
+                
+        <div id="https://orcid.org/0000-0002-2997-5990">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://orcid.org/0000-0002-2997-5990">https://orcid.org/0000-0002-2997-5990</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Ana T. Freitas</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>Person</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">author<span>&nbsp;</span><a href="http://schema.org/author">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://orcid.org/0000-0001-5393-3195">Go to: </a> Carles Hernandez</h3>
+                
+                
+                
+                
+        <div id="https://orcid.org/0000-0001-5393-3195">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://orcid.org/0000-0001-5393-3195">https://orcid.org/0000-0001-5393-3195</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Carles Hernandez</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>Person</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">author<span>&nbsp;</span><a href="http://schema.org/author">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://spdx.org/licenses/Apache-2.0">Go to: </a> Apache License 2.0</h3>
+                
+                
+                
+                
+        <div id="https://spdx.org/licenses/Apache-2.0">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://spdx.org/licenses/Apache-2.0">https://spdx.org/licenses/Apache-2.0</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Apache License 2.0</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>CreativeWork</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">license<span>&nbsp;</span><a href="http://schema.org/license">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md">Go to: </a> Federated Learning RO-Crate Profile description (Markdown)</h3>
+                
+                
+                
+                
+        <div id="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md">https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Federated Learning RO-Crate Profile description (Markdown)</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>File</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">encodingFormat<span>&nbsp;</span><a href="http://schema.org/encodingFormat">[?]</a></th>
+            <td style='text-align:left'><span>text/markdown</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#%23hasSpecification">#hasSpecification</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://schema.org/CreativeWork">Go to: </a> CreativeWork</h3>
+                
+                
+                
+                
+        <div id="https://schema.org/CreativeWork">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://schema.org/CreativeWork">https://schema.org/CreativeWork</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>CreativeWork</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="http://www.w3.org/ns/dx/prof/Profile">Go to: </a> Profile</h3>
+                
+                
+                
+                
+        <div id="http://www.w3.org/ns/dx/prof/Profile">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="http://www.w3.org/ns/dx/prof/Profile">http://www.w3.org/ns/dx/prof/Profile</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Profile</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="http://schema.org/CreateAction">Go to: </a> CreateAction</h3>
+                
+                
+                
+                
+        <div id="http://schema.org/CreateAction">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="http://schema.org/CreateAction">http://schema.org/CreateAction</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>CreateAction</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="http://schema.org/SoftwareSourceCode">Go to: </a> SoftwareSourceCode</h3>
+                
+                
+                
+                
+        <div id="http://schema.org/SoftwareSourceCode">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="http://schema.org/SoftwareSourceCode">http://schema.org/SoftwareSourceCode</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>SoftwareSourceCode</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="http://schema.org/SoftwareApplication">Go to: </a> SoftwareApplication</h3>
+                
+                
+                
+                
+        <div id="http://schema.org/SoftwareApplication">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="http://schema.org/SoftwareApplication">http://schema.org/SoftwareApplication</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>SoftwareApplication</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://bioschemas.org/ComputationalWorkflow">Go to: </a> ComputationalWorkflow</h3>
+                
+                
+                
+                
+        <div id="https://bioschemas.org/ComputationalWorkflow">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://bioschemas.org/ComputationalWorkflow">https://bioschemas.org/ComputationalWorkflow</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>ComputationalWorkflow</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="http://schema.org/PropertyValue">Go to: </a> PropertyValue</h3>
+                
+                
+                
+                
+        <div id="http://schema.org/PropertyValue">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="http://schema.org/PropertyValue">http://schema.org/PropertyValue</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>PropertyValue</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json">Go to: </a> Federated Learning RO-Crate (RO-Crate JSON-LD)</h3>
+                
+                
+                
+                
+        <div id="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json">https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Federated Learning RO-Crate (RO-Crate JSON-LD)</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>File</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">encodingFormat<span>&nbsp;</span><a href="http://schema.org/encodingFormat">[?]</a></th>
+            <td style='text-align:left'><span>application/ld+json</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#%23hasExample">#hasExample</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html">Go to: </a> Federated Learning RO-Crate (RO-Crate HTML preview)</h3>
+                
+                <iframe src='https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html' width='100%' height='500'></iframe>
+                
+                
+        <div id="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html">https://github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Federated Learning RO-Crate (RO-Crate HTML preview)</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>File</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">encodingFormat<span>&nbsp;</span><a href="http://schema.org/encodingFormat">[?]</a></th>
+            <td style='text-align:left'><span>text/html</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#%23hasExample">#hasExample</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3> #hasSpecification</h3>
+                
+                
+                
+                
+        <div id="#hasSpecification">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><span>#hasSpecification</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>ResourceDescriptor</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasRole<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasRole">[?]</a></th>
+            <td style='text-align:left'><a href="http://www.w3.org/ns/dx/prof/role/specification">http://www.w3.org/ns/dx/prof/role/specification</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/profile.md">Federated Learning RO-Crate Profile description (Markdown)</a></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasResource<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasResource">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3> #hasExample</h3>
+                
+                
+                
+                
+        <div id="#hasExample">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><span>#hasExample</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>ResourceDescriptor</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasRole<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasRole">[?]</a></th>
+            <td style='text-align:left'><a href="http://www.w3.org/ns/dx/prof/role/example">http://www.w3.org/ns/dx/prof/role/example</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><a href="#https%3A//github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-metadata.json">Federated Learning RO-Crate (RO-Crate JSON-LD)</a></li>
+                        
+                        <li><a href="#https%3A//github.com/eScienceLab/federated-learning-ro-crate-profile/blob/main/0.1/example/ro-crate-preview.html">Federated Learning RO-Crate (RO-Crate HTML preview)</a></li>
+                        </ul></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasResource<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasResource">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//w3id.org/ro/fl-crate/0.1">Federated Learning RO-Crate Profile</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/><hr/><br/><br/></div>
+</div>
+
+
+
+
+
+</body>
+</html>
